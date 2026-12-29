@@ -1,0 +1,48 @@
+{
+ "repo": "14000-protected-areas-apis-for-agents-by-agentpopulation",
+ "title": "Protected areas API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 14329,
+ "unique_urls": 14329,
+ "services": 3139,
+ "formats": {
+  "json": 13640,
+  "xml": 266,
+  "csv": 140,
+  "geojson": 283
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 6101,
+  "Government & Open Data": 5015,
+  "Environment": 858,
+  "Hydrology & Oceans": 787,
+  "Transport & Mobility": 660,
+  "Hazards": 254,
+  "Statistics & Economy": 182,
+  "Weather & Climate": 147,
+  "Energy": 112,
+  "Maritime": 70,
+  "Science": 58,
+  "Aviation": 49,
+  "Health": 27,
+  "Finance": 9
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `protected, conservation, reserve, reserves, refuge`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Protected_areas_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 14329
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
